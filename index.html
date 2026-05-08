@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Catch Some Fish</title>
+
+<link rel="stylesheet" href="css/home.css">
+</head>
+
+<body class="norm2">
+
+<div class="navBara">
+    <h1>Catch Some Fish</h1>
+
+    <h3>
+        <a href="favorites.html" class="box-link"> Favorites fishies</a>
+    </h3>
+</div>
+
+<div class="grid-wrapper">
+
+    <div class="grid-container2">
+        <div class="box box-2">
+            <h2>Recent Fish</h2>
+            <div id="recentFish"></div>
+            <h2>Fish Discovery</h2>
+            <h4>
+            <span id="discoverCount">0</span> / 
+            <span id="totalFish">0</span>
+            </h4>
+        </div>
+
+        <div class="box box-1">
+            <div class="ocean" id="ocean"></div>
+        </div>
+
+        <div class="boxb box-4">
+            <img id="popupImage" src="">
+            <h2 id="popupName">Catch A Fish!</h2>
+            <p id="popupFact">Click a fish to learn about it.</p>
+
+            <button class="btn" id="favoriteBtn">Favorite Fish</button>
+        </div>
+
+        <div class="box search-box">
+            <h2>Search Fish</h2>
+            <input type="text" id="fishSearch" placeholder="Can't find the fish you like?">
+            <button class="btn" id="searchBtn">Search</button>
+            <div id="searchResult"></div>
+
+        </div>
+
+    </div>
+
+</div>
+
+<script src="js/fishData.js"></script>
+<script src="js/storage.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
